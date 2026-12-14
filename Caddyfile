@@ -4,7 +4,7 @@
 
 localhost:8001 {
   reverse_proxy :8000 {
-    @accel header C3s-Proxy-File *
+    @accel header C3-Proxy-File *
 
     handle_response @accel {
       header >Content-Type {rp.header.Content-Type}
@@ -15,7 +15,7 @@ localhost:8001 {
       header Vary {rp.header.Vary}
       header X-Frame-Options {rp.header.X-Frame-Options}
       header X-Content-Type-Options "nosniff"
-      rewrite * {rp.header.C3s-Proxy-File}
+      rewrite * {rp.header.C3-Proxy-File}
       root * /dev/null/set/this/to/your/c3s/media
       file_server
     }
