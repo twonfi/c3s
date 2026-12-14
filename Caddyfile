@@ -1,5 +1,5 @@
 # This is the only good part of C3s that's actually used in twonum.org.
-# It provides X-Accel-Proxy-like functionality.
+# It provides X-Accel-Redirect-like functionality.
 # Please set the values before using.
 
 localhost:8001 {
